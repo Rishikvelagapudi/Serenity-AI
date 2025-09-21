@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-multipart
+PyMuPDF
+python-docx
+spacy
+sentence-transformers
+scikit-learn
+sqlalchemy
+langchain
+openai
+langsmith-sdk
+requests
+python-dotenv
+streamlit

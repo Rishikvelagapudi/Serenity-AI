@@ -1,2 +1,1 @@
-# Serenity-AI
-Resume Relevance Check System
+# Resume Relevance Checker\n\n## Quick start\n\n```bash\npython -m venv venv\nsource venv/bin/activate\npip install -r backend/requirements.txt\npython -m spacy download en_core_web_sm\n```\n\n### Run backend\n```bash\nuvicorn backend.app.main:app --reload\n```\n\n### Run frontend\n```bash\nstreamlit run streamlit_app.py\n```\n
